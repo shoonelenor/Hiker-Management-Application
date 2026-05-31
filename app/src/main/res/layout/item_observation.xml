@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="3dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="#E0E0E0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Observation Text -->
+        <TextView
+            android:id="@+id/tvObservationText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Observation text"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Time of Observation -->
+        <TextView
+            android:id="@+id/tvObservationTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📅 01/01/2024 12:00"
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Location Display -->
+        <TextView
+            android:id="@+id/tvLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📍 Location: 16.8409, 96.1735"
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone"/>
+
+        <!-- Photo ImageView -->
+        <ImageView
+            android:id="@+id/ivObservationPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="#F0F0F0"
+            android:contentDescription="Observation Photo"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone"
+            app:cornerRadius="8dp"/>
+
+        <!-- Additional Comments -->
+        <TextView
+            android:id="@+id/tvAdditionalComments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Additional comments"
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Edit/Delete Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnEdit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Edit"
+                android:textSize="14sp"
+                android:layout_marginEnd="4dp"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                app:strokeColor="#7B3FF2"
+                android:textColor="#7B3FF2"/>
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Delete"
+                android:textSize="14sp"
+                android:layout_marginStart="4dp"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                app:strokeColor="#F44336"
+                android:textColor="#F44336"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
